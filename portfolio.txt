@@ -1,0 +1,6 @@
+STOCK PORTFOLIO REPORT 
+========================
+AAPL | Quantity: 5 | price: 180 | Total: 900
+MSFT | Quantity: 10 | price: 420 | Total: 4200
+TSLA | Quantity: 3 | price: 250 | Total: 750
+AMZN | Quantity: 8 | price: 200 | Total: 1600
